@@ -1,0 +1,157 @@
+
+/* @import url('https://fonts.googleapis.com/css2?family=Momo+Signature&display=swap');
+*{
+font-family: "Momo Signature", cursive;
+}  */
+
+.banner{
+    background-image: linear-gradient(#000000aa,#000000a2), url('banner.jpg');
+    height:100vh ;
+    background-repeat: no-repeat;
+    background-size: cover ;
+    background-position: center;
+    margin-bottom:6vh;
+}
+.banner-txt{
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.btn-order{
+    text-decoration: none;
+    background-color: #9a8975;
+    color:black;
+    padding:8px 25px;
+    border-radius: 20px;
+    transition:1s;
+}
+.btn-order:hover{
+    background-color: bisque;
+}
+.card-features{
+    background-color: #1f1f1f;
+    color: #fff;
+    text-align: center;
+    padding: 50px 0px;
+}
+.icon-features{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+.card-features p{
+    font-size: 16px;
+    font-weight: bold;
+}
+.card-features:hover{
+    cursor: pointer;
+    background-color: #404040;
+}
+.card-features{
+    font-size: 25px;
+}
+.CallUs{
+    background-color: #1f1f1f;
+    color: #fff;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+
+}
+.CallUs{
+    font-size: 25px;
+}
+.CallUs:hover{
+    cursor: pointer;
+    background-color: #404040;
+}
+.card-img-top{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 1px solid #eee;
+}
+
+.add-to-cart{
+    font-size: 30px;
+    color: #1f1f1f;
+}
+
+.add-to-cart:hover{
+    color: #18b307;
+    cursor: pointer;
+}
+
+.cart-icon-minus{
+    color: #d54141;
+    font-size: 30px;
+}
+
+.cart-icon-plus{
+    color: #008000;
+    font-size: 30px;
+}
+
+.cart-icon-delete:hover{
+    color: #868383;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.image-cart{
+    height: 100px;
+    width: 100px;
+    border: 5px solid rgb(160, 114, 114);
+    border-radius: 50%;
+}
+
+.success-animation {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+.success-icon {
+    font-size: 90px;
+    animation: pop 0.6s ease forwards;
+}
+
+/* Fade In Effect */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Pop + Bounce Effect */
+@keyframes pop {
+    0% {
+        transform: scale(0);
+        opacity: 0;
+    }
+    60% {
+        transform: scale(1.2);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+}
+
+.btn-warning {
+    background-color: #d4a017;
+    border: none;
+}
+
+.btn-warning:hover {
+    background-color: #b8860b;
+}
